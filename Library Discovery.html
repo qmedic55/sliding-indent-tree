@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eastbrook Libraries — Discovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* Default theme — Library (paper + oxblood) */
+      --paper:        #f3eee2;
+      --paper-2:      #ece6d5;
+      --surface:      #fbf8ef;
+      --ink:          #1c1814;
+      --ink-2:        #3a342c;
+      --muted:        #6c655a;
+      --muted-2:      #8a8275;
+      --hairline:     #d8cfba;
+      --hairline-2:   #c5b99c;
+      --accent:       #6a1f23;
+      --accent-ink:   #fbf8ef;
+      --accent-soft:  #f0d8d4;
+      --tag:          #efe8d4;
+      --good:         #2f5a3a;
+      --warn:         #8a4a1f;
+
+      --font-serif: "Newsreader", "Source Serif Pro", Georgia, serif;
+      --font-sans:  "Geist", ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif;
+      --font-mono:  "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    }
+
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    button { font-family: inherit; }
+
+    a { color: inherit; }
+
+    /* Util classes used across screens */
+    .serif { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.005em; }
+    .mono  { font-family: var(--font-mono); }
+    .smallcaps { font-family: var(--font-sans); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+    .hairline { border-color: var(--hairline); }
+
+    /* Loading state before React mounts */
+    .boot {
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; color: var(--muted);
+      font-family: var(--font-serif); font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"><div class="boot">Eastbrook Libraries — loading discovery…</div></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script src="data.js"></script>
+  <script src="data-collections.js"></script>
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="components.jsx"></script>
+  <script type="text/babel" src="screens.jsx"></script>
+  <script type="text/babel" src="screens-collections.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>

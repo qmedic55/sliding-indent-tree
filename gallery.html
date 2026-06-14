@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eastbrook Discovery — Prototype Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{--paper:#f3eee2;--surface:#fbf8ef;--ink:#1c1814;--ink2:#3a342c;--muted:#6c655a;--hairline:#d8cfba;--hairline2:#c5b99c;--accent:#6a1f23;--accentink:#fbf8ef;--accentsoft:#f0d8d4}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Geist",system-ui,sans-serif;line-height:1.5}
+    .wrap{max-width:920px;margin:0 auto;padding:56px 32px 80px}
+    .eyebrow{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+    h1{font-family:"Newsreader",Georgia,serif;font-size:42px;font-weight:500;letter-spacing:-.015em;line-height:1.08;margin:10px 0 0;max-width:18ch}
+    .lede{font-family:"Newsreader",serif;font-style:italic;font-size:18px;color:var(--muted);max-width:60ch;margin:14px 0 0;line-height:1.5}
+    h2{font-family:"Newsreader",serif;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    a.card{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--hairline);padding:20px;text-decoration:none;color:inherit}
+    a.card:hover{border-color:var(--hairline2)}
+    .tag{font-family:"Geist Mono",monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--accent);background:var(--accentsoft);align-self:flex-start;padding:2px 7px}
+    .ct{font-family:"Newsreader",serif;font-size:19px;font-weight:500}
+    .cd{font-size:13px;color:var(--muted)}
+    .full a.card{grid-column:1 / -1}
+    .note{margin-top:40px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--hairline);padding-top:14px}
+    code{font-family:"Geist Mono",monospace;font-size:12px;background:var(--surface);border:1px solid var(--hairline);padding:1px 5px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Eastbrook Collection Discovery · Prototype Gallery</div>
+    <h1>Deep-hierarchy tree navigation</h1>
+    <p class="lede">Prototypes for navigating a 10-level archival finding aid in a narrow sidebar without truncating long titles. Design notes &amp; full spec in <code>DESIGN_NOTES.md</code>.</p>
+
+    <h2>Recommended navigator</h2>
+    <div class="grid">
+      <a class="card" href="index.html">
+        <span class="tag">Primary · the live demo</span>
+        <span class="ct">Sliding-Indent Tree — with Siblings</span>
+        <span class="cd">Ancestors slide left &amp; compress as you go deeper, so the open level keeps full text width. Shows breadth (siblings) at every level.</span>
+      </a>
+      <a class="card" href="Sliding-Indent%20Tree.html">
+        <span class="tag">Single path</span>
+        <span class="ct">Sliding-Indent Tree</span>
+        <span class="cd">The same compress-ancestors mechanic on a single lineage — the clearest view of the core motion.</span>
+      </a>
+    </div>
+
+    <h2>Alternate interactions</h2>
+    <div class="grid">
+      <a class="card" href="Scroll-as-Depth%20Navigation.html">
+        <span class="tag">Alternate interaction</span>
+        <span class="ct">Scroll-as-Depth</span>
+        <span class="cd">Wheel/scroll drives depth — folders open progressively as you scroll down, collapse scrolling up. Open folder stays pinned in view.</span>
+      </a>
+      <a class="card" href="Deep%20Tree%20-%20Interactive%20Prototypes.html">
+        <span class="tag">Interactive set</span>
+        <span class="ct">Deep Tree — Interactive Prototypes</span>
+        <span class="cd">A set of interactive takes on navigating the deep hierarchy.</span>
+      </a>
+    </div>
+
+    <h2>Decision aids &amp; rationale</h2>
+    <div class="grid">
+      <a class="card" href="Deep%20Tree%20-%205%20Visual%20Solutions.html">
+        <span class="tag">Decision aid</span>
+        <span class="ct">Deep Tree — 5 Visual Solutions</span>
+        <span class="cd">Side-by-side of five approaches to the trilemma, each annotated with how it wins.</span>
+      </a>
+      <a class="card" href="Deep%20Tree%20-%20Navigation%20Patterns.html">
+        <span class="tag">Patterns</span>
+        <span class="ct">Deep Tree — Navigation Patterns</span>
+        <span class="cd">Catalogue of navigation patterns for deep trees.</span>
+      </a>
+      <a class="card" href="Deep%20Tree%20-%20Sidebar%20Contained.html">
+        <span class="tag">Constraint study</span>
+        <span class="ct">Sidebar-Contained Navigation</span>
+        <span class="cd">Keeping the whole navigator inside a narrow sidebar.</span>
+      </a>
+      <a class="card" href="Deep%20Tree%20-%20Long%20Names.html">
+        <span class="tag">Constraint study</span>
+        <span class="ct">Long Names in a Sidebar</span>
+        <span class="cd">How long titles behave without truncation.</span>
+      </a>
+      <a class="card" href="Collection%20Tree%20-%205%20Approaches.html">
+        <span class="tag">Decision aid</span>
+        <span class="ct">Collection Hierarchy — 5 Approaches</span>
+        <span class="cd">Five approaches to presenting the collection hierarchy.</span>
+      </a>
+    </div>
+
+    <h2>Surrounding product &amp; offline build</h2>
+    <div class="full">
+      <a class="card" href="Library%20Discovery.html">
+        <span class="tag">Full app</span>
+        <span class="ct">Library Discovery</span>
+        <span class="cd">Home · search results with facets + AI assistant · item detail with citation graph · Collection Discovery lobby. Deep-link a prototype with <code>?start=coastal-adaptation</code> · <code>wexler-maps</code> · <code>faculty-papers</code>.</span>
+      </a>
+    </div>
+    <div class="full" style="margin-top:16px">
+      <a class="card" href="Sliding-Indent%20Tree%20(standalone).html">
+        <span class="tag">Single file · works offline</span>
+        <span class="ct">Sliding-Indent Tree — standalone</span>
+        <span class="cd">The with-siblings demo with every dependency inlined into one HTML file (no CDN, no build). Save it and open from disk.</span>
+      </a>
+    </div>
+
+    <div class="note">
+      These are <strong>design references</strong> (React via in-browser Babel + CDN). In a production app, recreate them in your real environment and design system rather than shipping the Babel-in-browser setup. Full component specs, tokens, the 10-level mock data, state model, and a11y requirements are in <code>DESIGN_NOTES.md</code>.
+    </div>
+  </div>
+</body>
+</html>
